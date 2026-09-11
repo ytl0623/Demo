@@ -12575,3 +12575,102 @@ thunar-volman: Unsupported input device type "(null)".
 thunar-volman: Unsupported input device type "(null)".
 thunar-volman: Unsupported USB device type "usbhid".
 thunar-volman: Unsupported USB device type "usbhid".
+DG 模組初始化完成
+CDMC 模組初始化完成
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey24.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey32.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey64.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey96.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey128.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey192.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+file: /home/auo/Desktop/Demo/X11_GPU_to_DP_default/default_setting/1920_1080_RGBWGrey/Grey224.bmp
+ size not match! Panel: 1920*1080, BMP: 1920*900
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 正在產生解析度為 1920x1080 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 15:09:28 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1920x1080
+[系統] 虛擬桌面已成功啟動，解析度: 1920x1080
+[模式] Xorg Dummy 桌面擷取 -> CUDA 運算 -> DRM 輸出
+啟動主運算迴圈...
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[2458]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:2461): xfwm4-WARNING **: 15:09:31.061: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+(tracker-miner-fs-3:2529): Tracker-WARNING **: 15:09:31.755: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:2558): WARNING **: 15:09:31.969: EDID is empty
+
+** (xiccd:2558): CRITICAL **: 15:09:32.063: Gamma size is 0 at output xrandr-default
+
+** (xfdesktop:2499): WARNING **: 15:09:32.305: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:2596): GLib-GIO-CRITICAL **: 15:09:32.709: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:2596): GLib-GIO-CRITICAL **: 15:09:32.709: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:2596): GLib-GObject-WARNING **: 15:09:32.709: invalid (NULL) pointer instance
+
+(wrapper-2.0:2596): GLib-GObject-CRITICAL **: 15:09:32.709: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:2596): Gtk-WARNING **: 15:09:32.709: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:2596): Gtk-WARNING **: 15:09:32.812: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:2681): Gtk-WARNING **: 15:09:32.817: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+
+(wrapper-2.0:2594): Gtk-WARNING **: 15:09:32.835: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "hub".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported input device type "/dev/input/event8".
+thunar-volman: Unsupported input device type "/dev/input/event7".
+thunar-volman: Unsupported input device type "/dev/input/event6".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usb".
+
+(Thunar:2494): IBUS-WARNING **: 15:22:55.751: Unable to connect to ibus: Could not connect: Connection refused
+
+(xfce4-terminal:5313): IBUS-WARNING **: 15:24:05.114: Unable to connect to ibus: Could not connect: Connection refused

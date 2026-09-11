@@ -29319,3 +29319,667 @@ xrandr: Failed to get size of gamma for output default
 (II) Server terminated successfully (0). Closing log file.
 
 (xfce4-session:2398): dbind-WARNING **: 10:28:24.528: Could not open X display
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x660 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 14:30:26 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x660...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x660
+[系統] 虛擬桌面已成功啟動，解析度: 1036x660
+[ERROR] (NvDrmRenderer.cpp:565) <renderer0> Couldn't obtain DRM-KMS resources 
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+(II) Server terminated successfully (0). Closing log file.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x660 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 14:34:39 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x660...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x660
+[系統] 虛擬桌面已成功啟動，解析度: 1036x660
+[ERROR] (NvDrmRenderer.cpp:565) <renderer0> Couldn't obtain DRM-KMS resources 
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+(II) Server terminated successfully (0). Closing log file.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x660 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Jan  1 08:00:41 1970
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x660...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x660
+[系統] 虛擬桌面已成功啟動，解析度: 1036x660
+[ERROR] (NvDrmRenderer.cpp:565) <renderer0> Couldn't obtain DRM-KMS resources 
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+(II) Server terminated successfully (0). Closing log file.
+xfce4-session: Cannot open display: .
+Type 'xfce4-session --help' for usage.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x660 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 14:47:06 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x660...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x660
+[系統] 虛擬桌面已成功啟動，解析度: 1036x660
+[ERROR] (NvDrmRenderer.cpp:565) <renderer0> Couldn't obtain DRM-KMS resources 
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+(II) Server terminated successfully (0). Closing log file.
+xfce4-session: Cannot open display: .
+Type 'xfce4-session --help' for usage.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/0520/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x660 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 15:09:15 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x660...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x660
+[系統] 虛擬桌面已成功啟動，解析度: 1036x660
+[DRM] renderer0: connector index=0 (id=66), crtc index=0 (id=46), rotation=0
+[ERROR] (NvDrmRenderer.cpp:727) <renderer0> Connector 66 has no exact 1036x660 mode; refusing DRM scaling
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+(II) Server terminated successfully (0). Closing log file.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x1320 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 15:18:44 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x1320...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x1320
+[系統] 虛擬桌面已成功啟動，解析度: 1036x1320
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[DRM] renderer1: connector index=2 (id=74), crtc index=1 (id=59), rotation=180
+[模式] 固定 1W x 2H：Xorg Dummy 大桌面 -> CUDA 整張補償 -> DRM 上/下半部雙輸出
+啟動主運算迴圈...
+[DRM] plane 47 rotation=0
+[DRM] plane 60 rotation=180
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[2444]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:2448): xfwm4-WARNING **: 15:18:47.561: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+(tracker-miner-fs-3:2519): Tracker-WARNING **: 15:18:48.286: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:2545): WARNING **: 15:18:48.452: EDID is empty
+
+** (xiccd:2545): CRITICAL **: 15:18:48.543: Gamma size is 0 at output xrandr-default
+
+** (xfdesktop:2489): WARNING **: 15:18:48.829: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:2561): GLib-GIO-CRITICAL **: 15:18:49.210: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:2561): GLib-GIO-CRITICAL **: 15:18:49.210: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:2561): GLib-GObject-WARNING **: 15:18:49.210: invalid (NULL) pointer instance
+
+(wrapper-2.0:2561): GLib-GObject-CRITICAL **: 15:18:49.210: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:2561): Gtk-WARNING **: 15:18:49.210: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:2557): Gtk-WARNING **: 15:18:49.304: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:2561): Gtk-WARNING **: 15:18:49.328: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "(null)".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "hub".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported input device type "/dev/input/event4".
+thunar-volman: Unsupported input device type "/dev/input/event2".
+thunar-volman: Unsupported input device type "/dev/input/event3".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "hub".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported input device type "/dev/input/event4".
+thunar-volman: Unsupported input device type "/dev/input/event3".
+thunar-volman: Unsupported input device type "/dev/input/event2".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported input device type "/dev/input/event1".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported input device type "/dev/input/event4".
+thunar-volman: Unsupported input device type "/dev/input/event3".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+
+(xfce4-display-settings:10825): Gtk-WARNING **: 16:24:54.968: Content added to the action area of a dialog using header bars
+
+(xfce4-display-settings:10825): Gtk-WARNING **: 16:24:54.969: Content added to the action area of a dialog using header bars
+
+(nm-connection-editor:10857): Gtk-CRITICAL **: 16:25:14.820: gtk_box_gadget_distribute: assertion 'size >= 0' failed in GtkNotebook
+
+(nm-connection-editor:10857): Gtk-CRITICAL **: 16:25:14.822: gtk_box_gadget_distribute: assertion 'size >= 0' failed in GtkNotebook
+
+(nm-connection-editor:10857): Gtk-CRITICAL **: 16:25:29.581: gtk_box_gadget_distribute: assertion 'size >= 0' failed in GtkNotebook
+
+(nm-connection-editor:10857): Gtk-CRITICAL **: 16:25:29.583: gtk_box_gadget_distribute: assertion 'size >= 0' failed in GtkNotebook
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported input device type "/dev/input/event1".
+thunar-volman: Unsupported USB device type "usb".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported input device type "/dev/input/event4".
+thunar-volman: Unsupported input device type "/dev/input/event3".
+thunar-volman: Unsupported input device type "(null)".
+thunar-volman: Unsupported USB device type "usbhid".
+thunar-volman: Unsupported USB device type "usbhid".
+
+(xfsettingsd:2472): libxfce4ui-WARNING **: 16:38:24.376: ICE I/O Error
+
+(xfsettingsd:2472): libxfce4ui-WARNING **: 16:38:24.376: Disconnected from session manager.
+X connection to :1.0 broken (explicit kill or server shutdown).
+(II) Server terminated successfully (0). Closing log file.
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x1320 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Sep 10 16:38:37 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x1320...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x1320
+[系統] 虛擬桌面已成功啟動，解析度: 1036x1320
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[ERROR] (NvDrmRenderer.cpp:723) <renderer0> Connector 71 has no exact 1036x660 mode; refusing DRM scaling
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[12287]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:12290): xfwm4-WARNING **: 16:38:39.713: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+** (xiccd:12382): WARNING **: 16:38:40.274: EDID is empty
+
+(tracker-miner-fs-3:12360): Tracker-WARNING **: 16:38:40.362: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:12382): CRITICAL **: 16:38:40.388: Gamma size is 0 at output xrandr-default
+Process already running (98:Address already in use). Exiting.
+
+** (xfdesktop:12323): WARNING **: 16:38:40.604: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:12457): GLib-GIO-CRITICAL **: 16:38:41.189: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:12457): GLib-GIO-CRITICAL **: 16:38:41.189: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:12457): GLib-GObject-WARNING **: 16:38:41.189: invalid (NULL) pointer instance
+
+(wrapper-2.0:12457): GLib-GObject-CRITICAL **: 16:38:41.189: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:12457): Gtk-WARNING **: 16:38:41.189: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:12457): Gtk-WARNING **: 16:38:41.276: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:12455): Gtk-WARNING **: 16:38:41.288: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:12519): Gtk-WARNING **: 16:38:41.295: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+Reading package lists... 0%Reading package lists... 100%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+WARNING:root:can not import unity GI Namespace Dbusmenu not available
+WARNING:root:estimate_kernel_initrd_size_in_boot() returned '0' for kernel?
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x1320 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+X connection to :1.0 broken (explicit kill or server shutdown).
+
+(xfwm4:17288): Gtk-WARNING **: 08:15:27.583: cannot open display: :1.0
+xfce4-panel: Cannot open display: :1.0.
+Type "xfce4-panel --help" for usage.
+
+(xfsettingsd:17289): xfsettingsd-ERROR **: 08:15:27.587: Unable to open display.
+Failed to parse arguments: Cannot open display: :1.0
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Fri Sep 11 08:15:28 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x1320...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x1320
+[系統] 虛擬桌面已成功啟動，解析度: 1036x1320
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[ERROR] (NvDrmRenderer.cpp:723) <renderer0> Connector 71 has no exact 1036x660 mode; refusing DRM scaling
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[17363]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:17366): xfwm4-WARNING **: 08:15:30.981: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+(tracker-miner-fs-3:17430): Tracker-WARNING **: 08:15:31.573: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:17457): WARNING **: 08:15:31.606: EDID is empty
+Process already running (98:Address already in use). Exiting.
+
+** (xiccd:17457): CRITICAL **: 08:15:31.693: Gamma size is 0 at output xrandr-default
+
+** (xfdesktop:17399): WARNING **: 08:15:31.856: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:17519): GLib-GIO-CRITICAL **: 08:15:32.478: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:17519): GLib-GIO-CRITICAL **: 08:15:32.478: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:17519): GLib-GObject-WARNING **: 08:15:32.478: invalid (NULL) pointer instance
+
+(wrapper-2.0:17519): GLib-GObject-CRITICAL **: 08:15:32.478: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:17519): Gtk-WARNING **: 08:15:32.478: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:17519): Gtk-WARNING **: 08:15:32.552: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:17601): Gtk-WARNING **: 08:15:32.572: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+
+(wrapper-2.0:17516): Gtk-WARNING **: 08:15:32.576: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x1320 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+X connection to :1.0 broken (explicit kill or server shutdown).
+
+(xfwm4:19497): Gtk-WARNING **: 08:41:25.846: cannot open display: :1.0
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Fri Sep 11 08:41:26 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x1320...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x1320
+[系統] 虛擬桌面已成功啟動，解析度: 1036x1320
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[ERROR] (NvDrmRenderer.cpp:723) <renderer0> Connector 71 has no exact 1036x660 mode; refusing DRM scaling
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[19566]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:19569): xfwm4-WARNING **: 08:41:29.269: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+(tracker-miner-fs-3:19639): Tracker-WARNING **: 08:41:29.895: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:19672): WARNING **: 08:41:29.934: EDID is empty
+
+** (xiccd:19672): CRITICAL **: 08:41:30.003: Gamma size is 0 at output xrandr-default
+Process already running (98:Address already in use). Exiting.
+
+** (xfdesktop:19602): WARNING **: 08:41:30.229: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:19703): GLib-GIO-CRITICAL **: 08:41:30.736: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:19703): GLib-GIO-CRITICAL **: 08:41:30.736: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:19703): GLib-GObject-WARNING **: 08:41:30.736: invalid (NULL) pointer instance
+
+(wrapper-2.0:19703): GLib-GObject-CRITICAL **: 08:41:30.736: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:19703): Gtk-WARNING **: 08:41:30.736: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:19703): Gtk-WARNING **: 08:41:30.809: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:19697): Gtk-WARNING **: 08:41:30.819: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+(wrapper-2.0:19797): Gtk-WARNING **: 08:41:30.841: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/1420f/Grey224.bmp
+DMC 模組初始化完成
+[系統] 準備依據 config.csv 啟動虛擬桌面...
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1036x1320 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面與清理舊資源...
+X connection to :1.0 broken (explicit kill or server shutdown).
+
+(xfwm4:21883): Gtk-WARNING **: 08:51:27.219: cannot open display: :1.0
+
+(xfsettingsd:21884): xfsettingsd-ERROR **: 08:51:27.228: Unable to open display.
+Failed to parse arguments: Cannot open display: :1.0
+xfce4-panel: Cannot open display: :1.0.
+Type "xfce4-panel --help" for usage.
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Fri Sep 11 08:51:28 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1036x1320...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1036x1320
+[系統] 虛擬桌面已成功啟動，解析度: 1036x1320
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[DRM] renderer1: connector index=2 (id=74), crtc index=1 (id=59), rotation=180
+[模式] 固定 1W x 2H：Xorg Dummy 大桌面 -> CUDA 整張補償 -> DRM 上/下半部雙輸出
+啟動主運算迴圈...
+[DRM] plane 47 rotation=0
+[DRM] plane 60 rotation=180
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[21960]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:21963): xfwm4-WARNING **: 08:51:30.612: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 128 bits)).
+
+** (xiccd:22055): WARNING **: 08:51:31.239: EDID is empty
+
+** (xiccd:22055): CRITICAL **: 08:51:31.300: Gamma size is 0 at output xrandr-default
+
+(tracker-miner-fs-3:22030): Tracker-WARNING **: 08:51:31.303: Locale 'LANG' is not set, defaulting to C locale
+Process already running (98:Address already in use). Exiting.
+
+** (xfdesktop:21996): WARNING **: 08:51:31.571: Failed to set the background '/usr/share/backgrounds/xfce/xfce-verticals.png': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface ?org.freedesktop.DisplayManager.AccountsService?
+
+(wrapper-2.0:22094): GLib-GIO-CRITICAL **: 08:51:32.088: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:22094): GLib-GIO-CRITICAL **: 08:51:32.088: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:22094): GLib-GObject-WARNING **: 08:51:32.088: invalid (NULL) pointer instance
+
+(wrapper-2.0:22094): GLib-GObject-CRITICAL **: 08:51:32.088: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:22094): Gtk-WARNING **: 08:51:32.088: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+(wrapper-2.0:22094): Gtk-WARNING **: 08:51:32.169: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:22092): Gtk-WARNING **: 08:51:32.180: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
