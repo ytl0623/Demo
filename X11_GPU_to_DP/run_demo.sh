@@ -10,4 +10,4 @@ echo "[啟動腳本] 已成功切換工作目錄至: $SCRIPT_DIR"
 echo "[啟動腳本] 準備啟動主程式..."
 
 # 執行主程式
-sudo ./X11_GPU_cal_DP_module config.csv >> demo.log 2>&1
+sudo ./X11_GPU_cal_DP_module config.csv > demo.log 2>&1
