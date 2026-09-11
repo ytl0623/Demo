@@ -1,0 +1,4 @@
+#git rm -r --cached .
+
+*.bmp
+demo.log
