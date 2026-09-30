@@ -1,5 +1,3 @@
 #git rm -r --cached .
 
 *.bmp
-demo.log
-X11_GPU_cal_DP_module*

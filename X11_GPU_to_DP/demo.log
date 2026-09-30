@@ -1,0 +1,181 @@
+dg無法開啟檔案: 
+DG file error!
+[Error] DG 模組初始化異常!
+[IFilterModule] panel: 1320x1036, blockSize: 640, gridSize: 2137
+CDMC 模組初始化完成
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey24.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey32.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey64.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey96.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey128.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey192.bmp
+Can't open file: /home/auo/Desktop/Demo/X11_GPU_to_DP/combined/Grey224.bmp
+[IFilterModule] panel: 1320x1036, blockSize: 768, gridSize: 1781
+DMC 模組初始化完成
+[模式] 橫向 2W x 1H 雙螢幕模式 (1320x1036, 旋轉)：Xorg Dummy 桌面 (1320x1036) @ 120Hz -> CUDA 補償 -> CUDA 切片旋轉 (上片 CW 90°, 下片 CW 270°) -> DRM 雙輸出 (1036x660) @ 120Hz
+[系統] 準備依據 config.csv 啟動虛擬桌面 (120Hz)...
+[CDMC FIFO] 監聽執行緒已啟動: /tmp/cdmc_cmd
+[系統] 清除 XFCE 螢幕記憶檔，避免 xfsettingsd 干擾...
+[系統] 正在產生解析度為 1320x1036 的 Xorg 設定檔...
+[系統] 重啟 Xorg 虛擬桌面...
+
+X.Org X Server 1.21.1.4
+X Protocol Version 11, Revision 0
+Current Operating System: Linux ubuntu 5.15.185-tegra #1 SMP PREEMPT Thu Jan 15 19:24:38 PST 2026 aarch64
+Kernel command line: root=PARTUUID=dcb0575d-e50a-4425-b01d-adc23e73c4a4 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 firmware_class.path=/etc/firmware fbcon=map:0 video=efifb:off console=tty0 efi=runtime pci=pcie_bus_perf nvme.use_threaded_interrupts=1 nv-auto-config
+xorg-server 2:21.1.4-2ubuntu1.7~22.04.16 (For technical support please see http://www.ubuntu.com/support) 
+Current version of pixman: 0.40.0
+	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+(==) Log file: "/var/log/Xorg.1.log", Time: Thu Oct  1 11:37:28 2026
+(++) Using config file: "/tmp/custom_xorg.conf.dummy"
+(==) Using config directory: "/etc/X11/xorg.conf.d"
+(==) Using system config directory "/usr/share/X11/xorg.conf.d"
+access control disabled, clients can connect from any host
+[系統] 強制鎖定 xrandr 畫面大小為 1320x1036...
+xrandr: Failed to get size of gamma for output default
+[系統] 虛擬桌面啟動完畢！解析度已鎖定：1320x1036
+[系統] 虛擬桌面已成功啟動，解析度: 1320x1036 @ 120Hz
+[DRM] renderer0: connector index=1 (id=71), crtc index=0 (id=46), rotation=0
+[ERROR] (NvDrmRenderer.cpp:747) <renderer0> Failed to set connector 71 on CRTC 46
+[錯誤] DRM output 0 建立失敗；connector=0, crtc=-1
+terminate called without an active exception
+dbus-update-activation-environment: warning: error sending to systemd: org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+gpg-agent[7069]: can't set permissions of '/home/auo/.gnupg/private-keys-v1.d': Permission denied
+gpg-agent: a gpg-agent is already running - not starting a new one
+Another Window Manager (Xfwm4) is already running on screen :1.0
+To replace the current window manager, try "--replace"
+
+(xfwm4:7072): xfwm4-WARNING **: 11:37:55.847: Could not find a screen to manage, exiting
+xfsettingsd-Message: 11:37:55.884: Skipping screen 0, it already has an xsettings manager...
+xfsettingsd: Another clipboard manager is already running.
+
+(wrapper-2.0:7089): GLib-GIO-CRITICAL **: 11:38:05.112: g_file_new_for_path: assertion 'path != NULL' failed
+
+(wrapper-2.0:7089): GLib-GIO-CRITICAL **: 11:38:05.113: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(wrapper-2.0:7089): GLib-GObject-WARNING **: 11:38:05.113: invalid (NULL) pointer instance
+
+(wrapper-2.0:7089): GLib-GObject-CRITICAL **: 11:38:05.113: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(wrapper-2.0:7089): Gtk-WARNING **: 11:38:05.113: Attempting to add a widget with type GtkToggleButton to a container of type XfcePanelPlugin, but the widget is already inside a container of type XfcePanelPlugin, please remove the widget from its existing container first.
+
+** (wrapper-2.0:7088): WARNING **: 11:38:05.139: Binding 'XF86AudioLowerVolume' failed!
+
+(wrapper-2.0:7088): pulseaudio-plugin-WARNING **: 11:38:05.140: Could not have grabbed volume control keys. Is another volume control application (xfce4-volumed) running?
+
+** (wrapper-2.0:7088): WARNING **: 11:38:05.140: Binding 'XF86AudioPlay' failed!
+
+(wrapper-2.0:7088): pulseaudio-plugin-WARNING **: 11:38:05.140: Could not have grabbed multimedia control keys.
+
+(wrapper-2.0:7089): Gtk-WARNING **: 11:38:05.223: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner GtkToggleButton)
+
+(wrapper-2.0:7096): Gtk-WARNING **: 11:38:05.246: Negative content width -1 (allocation 1, extents 1x1) while allocating gadget (node button, owner XfceArrowButton)
+
+(wrapper-2.0:7088): Gtk-WARNING **: 11:38:05.292: Negative content width -3 (allocation 1, extents 2x2) while allocating gadget (node button, owner PulseaudioButton)
+
+** (xfdesktop:7137): CRITICAL **: 11:38:20.090: xfdesktop: already running, quitting.
+
+** (update-notifier:7165): WARNING **: 11:38:20.162: already running?
+Failure: Module initialization failed
+
+(tracker-miner-fs-3:7166): Tracker-WARNING **: 11:38:20.219: Locale 'LANG' is not set, defaulting to C locale
+
+** (xiccd:7188): WARNING **: 11:38:20.278: EDID is empty
+Process already running (98:Address already in use). Exiting.
+
+(nm-applet:7140): Gtk-WARNING **: 11:38:20.348: Can't set a parent on widget which has a parent
+
+** (xiccd:7188): CRITICAL **: 11:38:20.349: Gamma size is 0 at output xrandr-default
+Another notification daemon is running, exiting
+
+(nm-applet:7140): Gtk-CRITICAL **: 11:38:29.506: gtk_widget_destroy: assertion 'GTK_IS_WIDGET (widget)' failed
+
+(nm-applet:7140): Gtk-CRITICAL **: 11:38:29.506: gtk_widget_destroy: assertion 'GTK_IS_WIDGET (widget)' failed
+.04 ms, DRM輸出: 9.12 ms) | 即時FPS: 105.85
+[效能監控] 幀數: 960 | 平均單張: 9.42 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.06 ms) | 即時FPS: 106.16
+[效能監控] 幀數: 1080 | 平均單張: 9.39 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.03 ms) | 即時FPS: 106.47
+[效能監控] 幀數: 1200 | 平均單張: 9.34 ms (取Buffer: 0.35 ms, CUDA運算: 0.06 ms, DRM輸出: 8.93 ms) | 即時FPS: 107.07
+[效能監控] 幀數: 1320 | 平均單張: 9.47 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 9.09 ms) | 即時FPS: 105.62
+[效能監控] 幀數: 1440 | 平均單張: 9.50 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.15 ms) | 即時FPS: 105.24
+[效能監控] 幀數: 1560 | 平均單張: 9.14 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 8.78 ms) | 即時FPS: 109.44
+[效能監控] 幀數: 1680 | 平均單張: 9.32 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 8.96 ms) | 即時FPS: 107.32
+[效能監控] 幀數: 1800 | 平均單張: 9.51 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.16 ms) | 即時FPS: 105.11
+[效能監控] 幀數: 1920 | 平均單張: 9.44 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.11 ms) | 即時FPS: 105.90
+[效能監控] 幀數: 2040 | 平均單張: 9.34 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 8.99 ms) | 即時FPS: 107.08
+[效能監控] 幀數: 2160 | 平均單張: 8.56 ms (取Buffer: 0.35 ms, CUDA運算: 0.06 ms, DRM輸出: 8.15 ms) | 即時FPS: 116.81
+[效能監控] 幀數: 2280 | 平均單張: 9.45 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.10 ms) | 即時FPS: 105.87
+[效能監控] 幀數: 2400 | 平均單張: 9.34 ms (取Buffer: 0.33 ms, CUDA運算: 0.06 ms, DRM輸出: 8.95 ms) | 即時FPS: 107.11
+[效能監控] 幀數: 2520 | 平均單張: 9.15 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 8.79 ms) | 即時FPS: 109.29
+[效能監控] 幀數: 2640 | 平均單張: 9.53 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.19 ms) | 即時FPS: 104.89
+[效能監控] 幀數: 2760 | 平均單張: 9.53 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.18 ms) | 即時FPS: 104.88
+[效能監控] 幀數: 2880 | 平均單張: 9.33 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 8.96 ms) | 即時FPS: 107.18
+[效能監控] 幀數: 3000 | 平均單張: 9.33 ms (取Buffer: 0.32 ms, CUDA運算: 0.06 ms, DRM輸出: 8.96 ms) | 即時FPS: 107.14
+[效能監控] 幀數: 3120 | 平均單張: 8.56 ms (取Buffer: 0.42 ms, CUDA運算: 0.07 ms, DRM輸出: 8.08 ms) | 即時FPS: 116.78
+[效能監控] 幀數: 3240 | 平均單張: 9.10 ms (取Buffer: 0.34 ms, CUDA運算: 0.06 ms, DRM輸出: 8.70 ms) | 即時FPS: 109.91
+[效能監控] 幀數: 3360 | 平均單張: 9.14 ms (取Buffer: 0.33 ms, CUDA運算: 0.06 ms, DRM輸出: 8.75 ms) | 即時FPS: 109.45
+[效能監控] 幀數: 3480 | 平均單張: 9.59 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.24 ms) | 即時FPS: 104.28
+[效能監控] 幀數: 3600 | 平均單張: 9.50 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.16 ms) | 即時FPS: 105.26
+[效能監控] 幀數: 3720 | 平均單張: 9.39 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.07 ms) | 即時FPS: 106.50
+[效能監控] 幀數: 3840 | 平均單張: 9.49 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.18 ms) | 即時FPS: 105.35
+[效能監控] 幀數: 3960 | 平均單張: 9.46 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.12 ms) | 即時FPS: 105.73
+[效能監控] 幀數: 4080 | 平均單張: 9.00 ms (取Buffer: 0.33 ms, CUDA運算: 0.06 ms, DRM輸出: 8.61 ms) | 即時FPS: 111.16
+[效能監控] 幀數: 4200 | 平均單張: 9.45 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.10 ms) | 即時FPS: 105.80
+[效能監控] 幀數: 4320 | 平均單張: 9.44 ms (取Buffer: 0.28 ms, CUDA運算: 0.05 ms, DRM輸出: 9.12 ms) | 即時FPS: 105.92
+[效能監控] 幀數: 4440 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.33
+[效能監控] 幀數: 4560 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.18 ms) | 即時FPS: 105.50
+[效能監控] 幀數: 4680 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.18 ms) | 即時FPS: 105.51
+[效能監控] 幀數: 4800 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.43
+[效能監控] 幀數: 4920 | 平均單張: 9.48 ms (取Buffer: 0.25 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.45
+[效能監控] 幀數: 5040 | 平均單張: 9.49 ms (取Buffer: 0.25 ms, CUDA運算: 0.04 ms, DRM輸出: 9.20 ms) | 即時FPS: 105.32
+[效能監控] 幀數: 5160 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.34
+[效能監控] 幀數: 5280 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.18 ms) | 即時FPS: 105.52
+[效能監控] 幀數: 5400 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.37
+[效能監控] 幀數: 5520 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.43
+[效能監控] 幀數: 5640 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.20 ms) | 即時FPS: 105.36
+[效能監控] 幀數: 5760 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.44
+[效能監控] 幀數: 5880 | 平均單張: 9.45 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.10 ms) | 即時FPS: 105.78
+[效能監控] 幀數: 6000 | 平均單張: 9.53 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.18 ms) | 即時FPS: 104.97
+[效能監控] 幀數: 6120 | 平均單張: 9.43 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.10 ms) | 即時FPS: 105.99
+[效能監控] 幀數: 6240 | 平均單張: 9.50 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.16 ms) | 即時FPS: 105.30
+[效能監控] 幀數: 6360 | 平均單張: 8.99 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 8.62 ms) | 即時FPS: 111.21
+[效能監控] 幀數: 6480 | 平均單張: 8.81 ms (取Buffer: 0.35 ms, CUDA運算: 0.06 ms, DRM輸出: 8.41 ms) | 即時FPS: 113.46
+[效能監控] 幀數: 6600 | 平均單張: 8.96 ms (取Buffer: 0.39 ms, CUDA運算: 0.06 ms, DRM輸出: 8.51 ms) | 即時FPS: 111.58
+[效能監控] 幀數: 6720 | 平均單張: 8.73 ms (取Buffer: 0.36 ms, CUDA運算: 0.06 ms, DRM輸出: 8.31 ms) | 即時FPS: 114.54
+[效能監控] 幀數: 6840 | 平均單張: 8.91 ms (取Buffer: 0.36 ms, CUDA運算: 0.06 ms, DRM輸出: 8.49 ms) | 即時FPS: 112.19
+[效能監控] 幀數: 6960 | 平均單張: 9.53 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.22 ms) | 即時FPS: 104.89
+[效能監控] 幀數: 7080 | 平均單張: 9.48 ms (取Buffer: 0.32 ms, CUDA運算: 0.06 ms, DRM輸出: 9.11 ms) | 即時FPS: 105.43
+[效能監控] 幀數: 7200 | 平均單張: 9.38 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 9.00 ms) | 即時FPS: 106.63
+[效能監控] 幀數: 7320 | 平均單張: 9.38 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 9.01 ms) | 即時FPS: 106.64
+[效能監控] 幀數: 7440 | 平均單張: 9.03 ms (取Buffer: 0.33 ms, CUDA運算: 0.06 ms, DRM輸出: 8.65 ms) | 即時FPS: 110.73
+[效能監控] 幀數: 7560 | 平均單張: 9.36 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.00 ms) | 即時FPS: 106.78
+[效能監控] 幀數: 7680 | 平均單張: 8.91 ms (取Buffer: 0.33 ms, CUDA運算: 0.06 ms, DRM輸出: 8.52 ms) | 即時FPS: 112.26
+[效能監控] 幀數: 7800 | 平均單張: 9.51 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.14 ms) | 即時FPS: 105.19
+[效能監控] 幀數: 7920 | 平均單張: 9.46 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 9.09 ms) | 即時FPS: 105.76
+[效能監控] 幀數: 8040 | 平均單張: 9.50 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.13 ms) | 即時FPS: 105.28
+[效能監控] 幀數: 8160 | 平均單張: 9.48 ms (取Buffer: 0.29 ms, CUDA運算: 0.05 ms, DRM輸出: 9.14 ms) | 即時FPS: 105.53
+[效能監控] 幀數: 8280 | 平均單張: 9.47 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.12 ms) | 即時FPS: 105.59
+[效能監控] 幀數: 8400 | 平均單張: 9.45 ms (取Buffer: 0.28 ms, CUDA運算: 0.04 ms, DRM輸出: 9.13 ms) | 即時FPS: 105.81
+[效能監控] 幀數: 8520 | 平均單張: 9.39 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.08 ms) | 即時FPS: 106.51
+[效能監控] 幀數: 8640 | 平均單張: 9.53 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.23 ms) | 即時FPS: 104.90
+[效能監控] 幀數: 8760 | 平均單張: 9.46 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.15 ms) | 即時FPS: 105.75
+[效能監控] 幀數: 8880 | 平均單張: 9.44 ms (取Buffer: 0.28 ms, CUDA運算: 0.05 ms, DRM輸出: 9.11 ms) | 即時FPS: 105.96
+[效能監控] 幀數: 9000 | 平均單張: 9.35 ms (取Buffer: 0.30 ms, CUDA運算: 0.05 ms, DRM輸出: 9.00 ms) | 即時FPS: 106.95
+[效能監控] 幀數: 9120 | 平均單張: 9.50 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 9.13 ms) | 即時FPS: 105.25
+[效能監控] 幀數: 9240 | 平均單張: 9.45 ms (取Buffer: 0.31 ms, CUDA運算: 0.05 ms, DRM輸出: 9.08 ms) | 即時FPS: 105.87
+[效能監控] 幀數: 9360 | 平均單張: 9.47 ms (取Buffer: 0.34 ms, CUDA運算: 0.06 ms, DRM輸出: 9.07 ms) | 即時FPS: 105.64
+[效能監控] 幀數: 9480 | 平均單張: 9.39 ms (取Buffer: 0.34 ms, CUDA運算: 0.06 ms, DRM輸出: 8.99 ms) | 即時FPS: 106.47
+[效能監控] 幀數: 9600 | 平均單張: 9.22 ms (取Buffer: 0.32 ms, CUDA運算: 0.05 ms, DRM輸出: 8.84 ms) | 即時FPS: 108.43
+[效能監控] 幀數: 9720 | 平均單張: 9.53 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.22 ms) | 即時FPS: 104.95
+[效能監控] 幀數: 9840 | 平均單張: 9.53 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.22 ms) | 即時FPS: 104.94
+[效能監控] 幀數: 9960 | 平均單張: 9.51 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.21 ms) | 即時FPS: 105.13
+[效能監控] 幀數: 10080 | 平均單張: 9.43 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.12 ms) | 即時FPS: 106.06
+[效能監控] 幀數: 10200 | 平均單張: 9.43 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.13 ms) | 即時FPS: 106.05
+[效能監控] 幀數: 10320 | 平均單張: 9.51 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.16
+[效能監控] 幀數: 10440 | 平均單張: 9.51 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.21 ms) | 即時FPS: 105.19
+[效能監控] 幀數: 10560 | 平均單張: 9.48 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.18 ms) | 即時FPS: 105.45
+[效能監控] 幀數: 10680 | 平均單張: 9.51 ms (取Buffer: 0.27 ms, CUDA運算: 0.04 ms, DRM輸出: 9.20 ms) | 即時FPS: 105.11
+[效能監控] 幀數: 10800 | 平均單張: 9.49 ms (取Buffer: 0.26 ms, CUDA運算: 0.04 ms, DRM輸出: 9.19 ms) | 即時FPS: 105.42
