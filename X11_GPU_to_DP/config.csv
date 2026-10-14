@@ -1,7 +1,7 @@
-panel_width,1036,,,
-panel_height,660,,,,,,
+panel_width,1320,,,
+panel_height,1036,,,,,,
 demura_levels,24,32,64,96,128,192,224
-demura_bmp_folder_path,/home/auo/Desktop/Demo/X11_GPU_to_DP/single,,,,,,
+demura_bmp_folder_path,/home/auo/Desktop/Demo/X11_GPU_to_DP/combined,,,,,,
 demura_file_name_header,R,G,B,Grey,,,
 file_ext,.bmp,,,,,,
 dg_csv_path,,,,,,,
