@@ -4,4 +4,4 @@ demura_levels,24,32,64,96,128,192,224
 demura_bmp_folder_path,/home/auo/Desktop/Demo/X11_GPU_to_DP/single,,,,,,
 demura_file_name_header,R,G,B,Grey,,,
 file_ext,.bmp,,,,,,
-dg_csv_path,,,,,,,
+dg_csv_path,/home/auo/Desktop/Demo/X11_GPU_to_DP/DG.csv
