@@ -60,6 +60,6 @@ echo "[系統] 強制鎖定 xrandr 畫面大小為 ${WIDTH}x${HEIGHT}..."
 xrandr --output default --mode ${WIDTH}x${HEIGHT} --rate 120
 
 # 啟動 XFCE 桌面
-runuser -l "auo" -c "export DISPLAY=:1 && dbus-launch xfce4-session &"
+runuser -l "auo" -c "export DISPLAY=:1 && dbus-launch xfce4-session >/dev/null 2>&1 &"
 
 echo "[系統] 虛擬桌面啟動完畢！解析度已鎖定：${WIDTH}x${HEIGHT}"
