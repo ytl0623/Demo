@@ -45,14 +45,27 @@ EndSection
 EOF
 
 echo "[系統] 重啟 Xorg 虛擬桌面..."
-sudo pkill Xorg
-sleep 1
+if pgrep -x Xorg >/dev/null 2>&1; then
+    sudo pkill Xorg
+    for _ in $(seq 1 40); do   # 最多等 2 秒
+        if ! pgrep -x Xorg >/dev/null 2>&1 && [ ! -e /tmp/.X1-lock ]; then
+            break
+        fi
+        sleep 0.05
+    done
+fi
 
 # 啟動原本有支援滑鼠鍵盤的 Xorg Dummy
 sudo Xorg :1 -noreset +extension GLX +extension RANDR +extension RENDER -config $CONF_FILE &
-sleep 2
 
 export DISPLAY=:1
+for _ in $(seq 1 60); do   # 最多等 3 秒
+    if [ -S /tmp/.X11-unix/X1 ] && xset q >/dev/null 2>&1; then
+        break
+    fi
+    sleep 0.05
+done
+
 xhost +
 
 echo "[系統] 強制鎖定 xrandr 畫面大小為 ${WIDTH}x${HEIGHT}..."
